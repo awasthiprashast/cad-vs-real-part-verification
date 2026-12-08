@@ -1,0 +1,8 @@
+{
+  "thresholds": [
+    20,
+    2,
+    0.5
+  ],
+  "placement_px": 26.0
+}

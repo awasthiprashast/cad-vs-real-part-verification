@@ -1,0 +1,68 @@
+{
+  "thresholds": {
+    "dE": 20,
+    "edge": 2,
+    "tex": 0.5
+  },
+  "calibration_f1": 0.8413793103448275,
+  "absent_detection_heldout": {
+    "tp": 47,
+    "fp": 4,
+    "fn": 7,
+    "precision": 0.9215686274509803,
+    "recall": 0.8703703703703703,
+    "f1": 0.8952380952380952
+  },
+  "ablation_heldout": {
+    "contrast only (dE)": {
+      "tp": 54,
+      "fp": 526,
+      "fn": 0,
+      "precision": 0.09310344827586207,
+      "recall": 1.0,
+      "f1": 0.17034700315457413
+    },
+    "edge only": {
+      "tp": 22,
+      "fp": 10,
+      "fn": 32,
+      "precision": 0.6875,
+      "recall": 0.4074074074074074,
+      "f1": 0.5116279069767441
+    },
+    "texture only": {
+      "tp": 47,
+      "fp": 71,
+      "fn": 7,
+      "precision": 0.3983050847457627,
+      "recall": 0.8703703703703703,
+      "f1": 0.5465116279069768
+    },
+    "combined (final)": {
+      "tp": 47,
+      "fp": 4,
+      "fn": 7,
+      "precision": 0.9215686274509803,
+      "recall": 0.8703703703703703,
+      "f1": 0.8952380952380952
+    }
+  },
+  "false_alarm_rate_on_ok": 0.0,
+  "absent_called_on_displaced": 0.0625,
+  "absent_called_on_occluded": 0.0,
+  "n_parts_heldout": 1120,
+  "n_absent_heldout": 54,
+  "placement": {
+    "threshold_px": 26.0,
+    "heldout": {
+      "tp": 16,
+      "fp": 12,
+      "fn": 42,
+      "precision": 0.5714285714285714,
+      "recall": 0.27586206896551724,
+      "f1": 0.37209302325581395
+    },
+    "n": 574,
+    "n_displaced": 58
+  }
+}
